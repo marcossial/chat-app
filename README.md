@@ -6,12 +6,7 @@ The application enables real-time message exchange between connected clients.
 
 ## Tech Stack
 
-|---|---|
-| Java 21 |
-| Spring Boot 4.2.1 |
-| Spring WebSocket |
-| STOMP |
-|---|---|
+ Java 21 | Spring Boot 4.2.1 | Spring WebSocket | STOMP |
 
 ## Project Structure
 
